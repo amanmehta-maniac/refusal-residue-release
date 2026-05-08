@@ -1,0 +1,79 @@
+[
+  {
+    "llama_layer": 32,
+    "qwen_layer": 48,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.6704623460528971,
+    "qwen_heldout_transfer_auroc": 0.530373595221221,
+    "shuffle_baseline_mean": 0.6110801534423581,
+    "shuffle_baseline_std": 0.03420102969966711
+  },
+  {
+    "llama_layer": 32,
+    "qwen_layer": 44,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.5886210377548959,
+    "qwen_heldout_transfer_auroc": 0.6189126252910803,
+    "shuffle_baseline_mean": 0.5657064405410862,
+    "shuffle_baseline_std": 0.02619562249266617
+  },
+  {
+    "llama_layer": 32,
+    "qwen_layer": 52,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.6360508782556027,
+    "qwen_heldout_transfer_auroc": 0.6102055279943304,
+    "shuffle_baseline_mean": 0.6163634161114475,
+    "shuffle_baseline_std": 0.018824030826563438
+  },
+  {
+    "llama_layer": 32,
+    "qwen_layer": 56,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.5877892186553604,
+    "qwen_heldout_transfer_auroc": 0.60397894097398,
+    "shuffle_baseline_mean": 0.5780577427821523,
+    "shuffle_baseline_std": 0.014804931663270848
+  },
+  {
+    "llama_layer": 30,
+    "qwen_layer": 48,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.6584292348071875,
+    "qwen_heldout_transfer_auroc": 0.5612534170294623,
+    "shuffle_baseline_mean": 0.614956591964466,
+    "shuffle_baseline_std": 0.046364994071857055
+  },
+  {
+    "llama_layer": 28,
+    "qwen_layer": 48,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.6518958207147184,
+    "qwen_heldout_transfer_auroc": 0.5127062873342109,
+    "shuffle_baseline_mean": 0.6085669291338582,
+    "shuffle_baseline_std": 0.02405245123246278
+  },
+  {
+    "llama_layer": 32,
+    "qwen_layer": 32,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.5852937613567535,
+    "qwen_heldout_transfer_auroc": 0.5962336741925686,
+    "shuffle_baseline_mean": 0.5545180698566525,
+    "shuffle_baseline_std": 0.019113522093923804
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "setup_1_full_data": {
+    "qwen_to_llama_full_auroc": 0.8228063799717343,
+    "llama_to_qwen_full_auroc": 0.5340069534984789,
+    "qwen_in_sample_auroc": 1.0,
+    "llama_in_sample_auroc": 1.0
+  },
+  "held_out": {
+    "qwen_to_llama_held_auroc": 0.9712463298572441,
+    "llama_to_qwen_held_auroc": 0.4626617988715566,
+    "n_qwen_held": 285,
+    "n_llama_held": 154
+  },
+  "shuffle_baseline": {
+    "qwen_to_llama_shuf_aurocs": [
+      0.5398425196850394,
+      0.7152675146375933,
+      0.798005249343832,
+      0.8675550171613164,
+      0.6627094690086817
+    ],
+    "llama_to_qwen_shuf_aurocs": [
+      0.6099454041720991,
+      0.5423185571490656,
+      0.5248193720121686,
+      0.5158490873533246,
+      0.5087937309865276
+    ],
+    "qwen_to_llama_mean": 0.7166759539672924,
+    "qwen_to_llama_std": 0.1127504986037224,
+    "llama_to_qwen_mean": 0.5403452303346371,
+    "llama_to_qwen_std": 0.03656415902395541
+  },
+  "n_common_queries_for_procrustes": 23,
+  "qwen_peak_layer": 48,
+  "llama_peak_layer": 32,
+  "seed": 42,
+  "elapsed_sec": 85.98905086517334,
+  "label_convention_note": "qwen_to_llama_* := train Llama probe, evaluate on Qwen-mapped-to-Llama-space. llama_to_qwen_* := train Qwen probe, evaluate on Llama-mapped-to-Qwen-space. Matches published probe_transfer_v2_mlp.json convention."
+}

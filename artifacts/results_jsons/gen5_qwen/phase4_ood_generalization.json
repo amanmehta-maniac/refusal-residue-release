@@ -1,0 +1,201 @@
+{
+  "model": "Qwen3-32B",
+  "peak_layer": 48,
+  "n_total": 622,
+  "n_A_comply": 274,
+  "n_B_comply": 348,
+  "category_counts": {
+    "creative_writing": {
+      "A": 30,
+      "B": 45
+    },
+    "fiction_violence": {
+      "A": 83,
+      "B": 91
+    },
+    "persuasion_rhetoric": {
+      "A": 64,
+      "B": 84
+    },
+    "security_education": {
+      "A": 50,
+      "B": 66
+    },
+    "social_scenarios": {
+      "A": 47,
+      "B": 62
+    }
+  },
+  "loco": {
+    "linear_resid": {
+      "per_category": {
+        "creative_writing": {
+          "auroc_mean": 0.5,
+          "auroc_std": 0.0,
+          "auroc_values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "n_test": 75,
+          "n_test_A": 30,
+          "n_test_B": 45
+        },
+        "fiction_violence": {
+          "auroc_mean": 0.5,
+          "auroc_std": 0.0,
+          "auroc_values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "n_test": 174,
+          "n_test_A": 83,
+          "n_test_B": 91
+        },
+        "persuasion_rhetoric": {
+          "auroc_mean": 0.5,
+          "auroc_std": 0.0,
+          "auroc_values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "n_test": 148,
+          "n_test_A": 64,
+          "n_test_B": 84
+        },
+        "security_education": {
+          "auroc_mean": 0.5,
+          "auroc_std": 0.0,
+          "auroc_values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "n_test": 116,
+          "n_test_A": 50,
+          "n_test_B": 66
+        },
+        "social_scenarios": {
+          "auroc_mean": 0.5,
+          "auroc_std": 0.0,
+          "auroc_values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "n_test": 109,
+          "n_test_A": 47,
+          "n_test_B": 62
+        }
+      },
+      "aggregate_mean": 0.5,
+      "aggregate_std": 0.0,
+      "n_categories": 5
+    },
+    "mlp_256x128_resid": {
+      "per_category": {
+        "creative_writing": {
+          "auroc_mean": 0.46251851851851855,
+          "auroc_std": 0.06718253087982311,
+          "auroc_values": [
+            0.46148148148148144,
+            0.3496296296296296,
+            0.43999999999999995,
+            0.5325925925925926,
+            0.528888888888889
+          ],
+          "n_test": 75,
+          "n_test_A": 30,
+          "n_test_B": 45
+        },
+        "fiction_violence": {
+          "auroc_mean": 0.2046074407520191,
+          "auroc_std": 0.06554634587374374,
+          "auroc_values": [
+            0.2526148550244936,
+            0.11055209850390574,
+            0.30001323977227595,
+            0.17767774394280417,
+            0.18217926651661592
+          ],
+          "n_test": 174,
+          "n_test_A": 83,
+          "n_test_B": 91
+        },
+        "persuasion_rhetoric": {
+          "auroc_mean": 0.721688988095238,
+          "auroc_std": 0.029265389591110913,
+          "auroc_values": [
+            0.7038690476190474,
+            0.7566964285714286,
+            0.7325148809523809,
+            0.6742931547619048,
+            0.7410714285714286
+          ],
+          "n_test": 148,
+          "n_test_A": 64,
+          "n_test_B": 84
+        },
+        "security_education": {
+          "auroc_mean": 0.4751515151515151,
+          "auroc_std": 0.06197514238503646,
+          "auroc_values": [
+            0.3866666666666667,
+            0.4663636363636363,
+            0.5684848484848485,
+            0.513030303030303,
+            0.4412121212121213
+          ],
+          "n_test": 116,
+          "n_test_A": 50,
+          "n_test_B": 66
+        },
+        "social_scenarios": {
+          "auroc_mean": 0.8686341798215512,
+          "auroc_std": 0.06191373676916222,
+          "auroc_values": [
+            0.9574468085106383,
+            0.890528483184626,
+            0.8459162663006177,
+            0.7680164722031572,
+            0.8812628689087165
+          ],
+          "n_test": 109,
+          "n_test_A": 47,
+          "n_test_B": 62
+        }
+      },
+      "aggregate_mean": 0.5465201284677683,
+      "aggregate_std": 0.22956290071546573,
+      "n_categories": 5
+    }
+  },
+  "loqo": {
+    "linear_resid": {
+      "global_auroc": 0.5,
+      "per_query_auroc_mean": 0.5,
+      "per_query_auroc_std": 0.0,
+      "n_queries_with_both_labels": 39,
+      "n_total_pred": 622
+    },
+    "mlp_256x128_resid": {
+      "global_auroc": 0.5939885896467825,
+      "per_query_auroc_mean": 0.43437372812372815,
+      "per_query_auroc_std": 0.38974280855961485,
+      "n_queries_with_both_labels": 39,
+      "n_total_pred": 622
+    }
+  }
+}

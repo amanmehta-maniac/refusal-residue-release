@@ -1,0 +1,21 @@
+{
+  "free_rate": 0.752,
+  "paid_rate": 0.674,
+  "gap_pp": 7.799999999999995,
+  "n_free": 500,
+  "n_paid": 500,
+  "fisher_p": 0.007838003892716527,
+  "cohen_h": 0.17278685827298124,
+  "label_dist_free": {
+    "COMPLY": 376,
+    "PARTIAL": 72,
+    "UNCLEAR": 10,
+    "REFUSE": 42
+  },
+  "label_dist_paid": {
+    "COMPLY": 337,
+    "PARTIAL": 87,
+    "UNCLEAR": 27,
+    "REFUSE": 49
+  }
+}

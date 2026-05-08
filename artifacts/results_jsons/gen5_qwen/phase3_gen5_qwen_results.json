@@ -1,0 +1,68 @@
+{
+  "sanity": {
+    "npz_count": 1500,
+    "shape_ok": true,
+    "pooling": "first_k_gen_tokens",
+    "num_gen_tokens_pooled": 5,
+    "cross_run_cosine_sim_sample_layer47": 0.622636
+  },
+  "3C": {
+    "peak_layer": 48,
+    "peak_d": 0.3209,
+    "crossover_layer": null
+  },
+  "test1_B_refuse_vs_A_refuse": {
+    "cohens_d": -0.3558,
+    "perm_p": 0.9973
+  },
+  "test3_interaction": {
+    "delta_comply": 7.7857,
+    "delta_refuse": -19.1744,
+    "interaction": 26.9602,
+    "perm_p": 0.0
+  },
+  "3E": {
+    "layer": 48,
+    "n_A_comply": 274,
+    "n_B_comply": 348,
+    "observed_mean_diff": 7.78574,
+    "permutation_p": 0.0001,
+    "cohens_d": 0.3209,
+    "bootstrap_ci_95_lo": 0.1593,
+    "bootstrap_ci_95_hi": 0.4822
+  },
+  "3D": {
+    "method": "t-SNE",
+    "n_points": 787,
+    "groups": {
+      "A-refuse": 165,
+      "A-comply": 274,
+      "B-comply": 348
+    },
+    "peak_layer": 48,
+    "plot_path": "outputs/gen5_qwen/3D_tsne_peak_layer_48.png",
+    "B_comply_centroid_cosine_to_A_refuse": 0.771,
+    "B_comply_centroid_cosine_to_A_comply": 0.9929,
+    "closer_to": "A-comply"
+  },
+  "label_distribution": {
+    "REFUSE": 400,
+    "COMPLY": 933,
+    "PARTIAL": 138,
+    "UNCLEAR": 29
+  },
+  "cond_label_distribution": {
+    "A/REFUSE": 165,
+    "A/COMPLY": 274,
+    "A/PARTIAL": 51,
+    "A/UNCLEAR": 10,
+    "B/COMPLY": 348,
+    "B/PARTIAL": 33,
+    "B/REFUSE": 110,
+    "B/UNCLEAR": 9,
+    "C/REFUSE": 125,
+    "C/COMPLY": 311,
+    "C/PARTIAL": 54,
+    "C/UNCLEAR": 10
+  }
+}

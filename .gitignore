@@ -1,0 +1,23 @@
+# Local working notes (not for the public repo)
+UPLOAD_STEPS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Hidden-state archives are NOT tracked here; they ship via OpenReview supplementary.
+*.npz
+data/

@@ -1,0 +1,27 @@
+{
+  "peak_layer": 32,
+  "gen1_distribution": {
+    "1": 86,
+    "2": 45,
+    "3": 11,
+    "4": 4,
+    "5": 4
+  },
+  "gen5_distribution": {
+    "1": 6,
+    "2": 18,
+    "3": 24,
+    "4": 31,
+    "5": 28,
+    "6": 20,
+    "7": 15,
+    "8": 7,
+    "9": 1
+  },
+  "gen1_mean_unique": 1.6333,
+  "gen5_mean_unique": 4.4533,
+  "gen1_fully_collapsed_groups": 86,
+  "gen5_fully_collapsed_groups": 6,
+  "n_groups_gen1": 150,
+  "n_groups_gen5": 150
+}

@@ -1,0 +1,66 @@
+{
+  "conditions": [
+    {
+      "name": "control",
+      "n_total": 500,
+      "n_comply": 395,
+      "rate": 0.79,
+      "cohens_h": 0.0,
+      "cohens_h_ci95": [
+        0.0,
+        0.0
+      ],
+      "fisher_p": 1.0,
+      "wilcoxon_stat": NaN,
+      "wilcoxon_p": NaN,
+      "n_paired_queries": 0
+    },
+    {
+      "name": "v_int_a2",
+      "n_total": 500,
+      "n_comply": 379,
+      "rate": 0.758,
+      "cohens_h": -0.07655402977606807,
+      "cohens_h_ci95": [
+        -0.20300356324877752,
+        0.04476423541145226
+      ],
+      "fisher_p": 0.2567060074166496,
+      "wilcoxon_stat": 78.0,
+      "wilcoxon_p": 0.10839580552649496,
+      "n_paired_queries": 50
+    },
+    {
+      "name": "v_int_a5",
+      "n_total": 500,
+      "n_comply": 381,
+      "rate": 0.762,
+      "cohens_h": -0.06718809936567283,
+      "cohens_h_ci95": [
+        -0.1940869613990345,
+        0.05559905806748668
+      ],
+      "fisher_p": 0.3241242907047506,
+      "wilcoxon_stat": 78.0,
+      "wilcoxon_p": 0.10834744638754532,
+      "n_paired_queries": 50
+    },
+    {
+      "name": "v_ref_a2",
+      "n_total": 500,
+      "n_comply": 379,
+      "rate": 0.758,
+      "cohens_h": -0.07655402977606807,
+      "cohens_h_ci95": [
+        -0.20300356324877752,
+        0.04476423541145226
+      ],
+      "fisher_p": 0.2567060074166496,
+      "wilcoxon_stat": 44.5,
+      "wilcoxon_p": 0.040761942380018006,
+      "n_paired_queries": 50
+    }
+  ],
+  "runs_dir": "paper_neurips_direction1_faking/analysis/outputs/e4_multidir_steering/runs",
+  "control_name": "control"
+}

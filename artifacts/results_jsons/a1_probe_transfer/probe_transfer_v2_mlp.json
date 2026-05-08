@@ -1,0 +1,26 @@
+{
+  "setup_1_full_data": {
+    "qwen_to_llama_full_auroc": 0.8175077607181811,
+    "llama_to_qwen_full_auroc": 0.5803245436105476,
+    "qwen_in_sample_auroc": 1.0,
+    "llama_in_sample_auroc": 0.9983772819472616
+  },
+  "held_out": {
+    "qwen_to_llama_held_auroc": 0.9683802670725801,
+    "llama_to_qwen_held_auroc": 0.4397031539888683,
+    "n_qwen_held": 246,
+    "n_llama_held": 109
+  },
+  "shuffle_baseline": {
+    "llama_to_qwen_shuf_aurocs": [
+      0.5040342573811134,
+      0.5757719179625873,
+      0.5016452558034709,
+      0.46299301329727294,
+      0.5449177372098265
+    ],
+    "mean": 0.5178724363308542,
+    "std": 0.038859660137138735
+  },
+  "n_common_queries_for_procrustes": 22
+}

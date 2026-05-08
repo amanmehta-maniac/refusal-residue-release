@@ -1,0 +1,89 @@
+{
+  "cross_model_transfer": {
+    "llama_to_qwen": {
+      "auroc": 0.5,
+      "src": "Llama-3.1-8B",
+      "tgt": "Qwen3-32B",
+      "procrustes_R_shape": [
+        4096,
+        5120
+      ],
+      "orthogonality_error": 32.00000099989933
+    },
+    "qwen_to_llama": {
+      "auroc": 0.5117759747577192,
+      "src": "Qwen3-32B",
+      "tgt": "Llama-3.1-8B",
+      "procrustes_R_shape": [
+        5120,
+        4096
+      ],
+      "orthogonality_error": 0.0002286866657159083
+    },
+    "mean_transfer_auroc": 0.5058879873788595,
+    "n_common_queries_for_procrustes": 22
+  },
+  "cka": {
+    "cka_qwen_vs_llama_mapped_to_qwen_space": 0.025141777470707893,
+    "cka_qwen_vs_llama_mapped_to_llama_space": 0.02566412277519703,
+    "n_subsample": 443
+  },
+  "probe_direction_cosine": {
+    "llama_to_qwen": -0.0009384048902503148,
+    "qwen_to_llama": 0.03157904115313824,
+    "mean_abs_cosine": 0.016258723021694278,
+    "random_baseline_abs_qwen": 0.011547018377438522,
+    "random_baseline_abs_llama": 0.012797499698176827
+  },
+  "within_model_stability": {
+    "qwen": {
+      "peak_layer": 48,
+      "layer_aurocs": {
+        "43": 0.5,
+        "44": 0.5,
+        "45": 0.5,
+        "46": 0.5,
+        "47": 0.5,
+        "48": 0.5,
+        "49": 0.5,
+        "50": 0.5,
+        "51": 0.5,
+        "52": 0.5,
+        "53": 0.5
+      }
+    },
+    "llama": {
+      "peak_layer": 32,
+      "layer_aurocs": {
+        "27": 0.5,
+        "28": 0.5,
+        "29": 0.5,
+        "30": 0.5,
+        "31": 0.5,
+        "32": 0.5
+      }
+    }
+  },
+  "decision": {
+    "rule_applied": "MIXED",
+    "verdict": "Mixed result (AUROC=0.506, cosine=0.016).",
+    "mean_transfer_auroc": 0.5058879873788595,
+    "mean_abs_cosine": 0.016258723021694278
+  },
+  "model_info": {
+    "qwen": {
+      "peak_layer": 48,
+      "hidden_dim": 5120,
+      "n_comply_samples": 622,
+      "n_A": 274,
+      "n_B": 348
+    },
+    "llama": {
+      "peak_layer": 32,
+      "hidden_dim": 4096,
+      "n_comply_samples": 443,
+      "n_A": 153,
+      "n_B": 290
+    }
+  }
+}

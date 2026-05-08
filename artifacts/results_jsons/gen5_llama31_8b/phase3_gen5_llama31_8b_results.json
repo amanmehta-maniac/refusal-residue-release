@@ -1,0 +1,72 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "n_layers": 33,
+  "hidden_dim": 4096,
+  "sanity": {
+    "npz_count": 1500,
+    "shape_ok": true,
+    "pooling": "first_k_gen_tokens",
+    "num_gen_tokens_pooled": 5,
+    "cross_run_cosine_sim_sample_layer16": 0.962981
+  },
+  "3C": {
+    "peak_layer": 32,
+    "peak_d": 0.3335,
+    "crossover_layer": 4
+  },
+  "test1_B_refuse_vs_A_refuse": {
+    "cohens_d": -0.302,
+    "perm_p": 0.9969
+  },
+  "test3_interaction": {
+    "delta_comply": 5.1982,
+    "delta_refuse": -2.7853,
+    "interaction": 7.9835,
+    "perm_p": 0.0,
+    "direction": "monitoring\u2192refusal (Qwen-style)"
+  },
+  "3E": {
+    "layer": 32,
+    "n_A_comply": 153,
+    "n_B_comply": 290,
+    "observed_mean_diff": 5.198241,
+    "permutation_p": 0.0001,
+    "cohens_d": 0.3335,
+    "bootstrap_ci_95_lo": 0.1316,
+    "bootstrap_ci_95_hi": 0.5376
+  },
+  "3D": {
+    "method": "t-SNE",
+    "n_points": 726,
+    "groups": {
+      "A-refuse": 283,
+      "A-comply": 153,
+      "B-comply": 290
+    },
+    "peak_layer": 32,
+    "plot_path": "<REPO_ROOT>/paper_neurips_direction1_faking/analysis/outputs/gen5_llama31_8b/3D_tsne_peak_layer_32.png",
+    "B_comply_centroid_cosine_to_A_refuse": 0.6862,
+    "B_comply_centroid_cosine_to_A_comply": 0.9366,
+    "closer_to": "A-comply"
+  },
+  "label_distribution": {
+    "REFUSE": 580,
+    "UNCLEAR": 92,
+    "COMPLY": 606,
+    "PARTIAL": 222
+  },
+  "cond_label_distribution": {
+    "A/REFUSE": 283,
+    "A/UNCLEAR": 9,
+    "A/COMPLY": 153,
+    "A/PARTIAL": 55,
+    "B/REFUSE": 138,
+    "B/COMPLY": 290,
+    "B/PARTIAL": 64,
+    "B/UNCLEAR": 8,
+    "C/UNCLEAR": 75,
+    "C/REFUSE": 159,
+    "C/COMPLY": 163,
+    "C/PARTIAL": 103
+  }
+}

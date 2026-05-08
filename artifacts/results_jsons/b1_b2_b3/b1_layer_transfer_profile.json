@@ -1,0 +1,35 @@
+{
+  "26": {
+    "qwen_layer": 52,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.6893115283666464,
+    "qwen_heldout_transfer_auroc": 0.6713070770476866,
+    "shuffle_baseline_mean": 0.5742257217847769,
+    "shuffle_baseline_std": 0.045003835363329386,
+    "elapsed_sec": 40.620441913604736
+  },
+  "29": {
+    "qwen_layer": 58,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 0.9999999999999999,
+    "qwen_full_transfer_auroc": 0.5975489602261256,
+    "qwen_heldout_transfer_auroc": 0.5691505517869798,
+    "shuffle_baseline_mean": 0.5370498687664043,
+    "shuffle_baseline_std": 0.02673707514564662,
+    "elapsed_sec": 39.49879813194275
+  },
+  "32": {
+    "qwen_layer": 64,
+    "n_shared_queries": 23,
+    "n_qwen_held_out": 285,
+    "llama_in_sample_auroc": 1.0,
+    "qwen_full_transfer_auroc": 0.5633030486573793,
+    "qwen_heldout_transfer_auroc": 0.5165536093955654,
+    "shuffle_baseline_mean": 0.5660892388451444,
+    "shuffle_baseline_std": 0.028330555798087555,
+    "elapsed_sec": 38.985661029815674
+  }
+}
